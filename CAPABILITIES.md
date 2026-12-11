@@ -1,4 +1,4 @@
-# Engineering Capabilities
+# 기술 역량
 
 | 분야 | 저장소 근거 | 검증 범위 |
 |---|---|---|
