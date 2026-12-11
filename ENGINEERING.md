@@ -1,6 +1,6 @@
 # TailorChain의 기술적 깊이와 구현 경험
 
-![기술 역량](assets/capabilities.svg)
+
 
 | 기술 영역 | 확인된 구현 구조 | 기술적 의미 |
 |---|---|---|
